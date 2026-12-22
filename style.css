@@ -108,3 +108,28 @@ footer {
         gap: 5px;
     }
 }
+
+header button {
+    border: 2px solid white;
+}
+
+body.dark{
+    background-color: #121212;
+    color: #e0e0e0
+}
+
+body.dark main{
+    background-color: #1e1e1e;
+}
+
+body.dark h2{
+    color:#8fb8e8;
+    border-color: #8fb8e8;
+}
+
+.error {
+    color: #c00000;
+}
+.success {
+    color: #1a7f37;
+}
